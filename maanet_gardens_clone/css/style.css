@@ -1,0 +1,481 @@
+.bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.asimovian-regular {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+#header{
+   
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: #2E7D32;
+    justify-content: space-between;
+    position: sticky;
+}
+#navbar{
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+    list-style: none;
+    
+}
+.logo{
+    
+    
+    flex-shrink: 0;
+    color: #f5f5f5;
+    margin-left: 10px;
+
+
+}
+#name{
+    color: #f5f5f5;
+    font-family: "Asimovian", sans-serif;
+}
+#name span{
+    font-size: 1.5em;
+    color: red;
+}
+#navbar li{
+    float: left;
+    margin: 5px;
+    list-style: none;
+    gap: 10px;
+    font-size: 1.2em;
+    background-color: #f5f5f5;
+    padding: 4px 8px;
+    border-radius: 10px;
+    font-family: "Bungee", sans-serif;
+
+}
+#navbar a{
+    text-decoration: none;
+    transition: 2s;
+}
+#navbar li:hover{
+    background-color: #ff7043;
+}
+.intro{
+    margin-top: 0;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    top: 0;
+    left: 0;
+    height: 400px;
+    background-image: url("../images/maanet6.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    color: #ffffff;
+
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.intro::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    pointer-events: none;
+
+}
+.intro h3{
+    margin-top: 5px;
+    font-size: 1.5em;
+    z-index: 2;
+    font-family: "Bungee", sans-serif;
+
+}
+.intro h1{
+    font-size: 3em;
+    margin-top: -10px;
+    z-index: 2;
+    font-family: "Asimovian", sans-serif;
+}
+.intro p{
+    font-size: 1.5em;
+    margin-top: -10px;
+    z-index: 2;
+}
+#maanet{
+    color: red;
+    font-size: 2em;
+    z-index: 2;
+}
+#learn{
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: large;
+    background-color: #ff7043;
+    color: white;
+    margin-right: 10px;
+    z-index: 2;
+    font-family: "Bungee", sans-serif;
+    
+}
+#learn:hover{
+    background-color: #6D4C41;
+    z-index: 2;
+}
+
+#Contact{
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: large;
+    background-color: rgb(218, 221, 12);
+    color: white;
+    margin-left: 10px;
+    z-index: 2;
+    font-family: "Bungee", sans-serif;
+}
+#Contact:hover{
+    background-color: red;
+    z-index: 3;
+}
+.centre{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #f5f5f5;
+    width: 100%;
+
+}
+.about{
+    width: 500px;
+    margin-top: 15px;
+    background-color: #4FC3F7;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 10px;
+    margin-left: 30px;
+
+}
+.about h1{
+    color: #2E7D32;
+  
+    margin-bottom: 60px;
+    padding-left: 10px;
+    font-family: "Asimovian", sans-serif;
+}
+.about p{
+    color: #212121;
+    margin-bottom: 60px;
+    padding-left: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.about button{
+    padding: 15px 20px;
+    border-radius: 10px;
+
+
+}
+.rooms{
+
+    display: flex;
+    max-width: 100%;
+    max-height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: #4FC3F7;
+    margin-top: 15px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.explore{
+    height: 200px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.explore h1{
+    text-align: center;
+    color: #2E7D32;
+    font-family: "Asimovian", sans-serif;
+
+}
+
+
+.room_images{
+    display: flex;
+    flex-direction: row;
+}
+.single{
+   border: 1px solid grey;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   border-radius: 8px;
+   margin: 5px;
+   margin-top: -60px;
+
+}
+.single img{
+    width: 300px;
+    border-radius: 10px;
+    
+}
+.content{
+    margin-left: 50px;
+}
+#whatsapp{
+    padding: 5px 8px;
+    border-radius: 6px;
+    background-color: #2E7D32;
+    color: #ffffff;
+
+}
+#whatsapp:hover{
+    background-color: aqua;
+    padding: 8px 12px;
+    color: black;
+}
+#booking{
+    padding: 5px 8px;
+    border-radius: 6px;
+    background-color: #011f03;
+    color: #ffffff;
+
+}
+#booking:hover{
+    background-color: red;
+    padding: 8px 12px;
+    color: black;
+}
+.services{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 30px ;
+    background-color: #f5f5dc;
+    padding-bottom:  10px ;
+
+}
+.services h1{
+    border-bottom: 3px double rgb(121, 1, 1);
+    font-family: "Asimovian", sans-serif;
+}
+.services p{
+    font-size: 1.3em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 40px;
+}
+.gallery{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+}
+.photos{
+    display: flex;
+    margin-bottom: 30px;
+
+}
+.photos img{
+    width: 250px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: 2px solid salmon;
+    border-radius: 10px;
+}
+.photos img:hover{
+    transform: translateY(-20px);
+
+
+}
+.gallery button{
+    padding: 20px 30px;
+    border-radius: 10px;
+    background-color: rgb(65, 148, 13);
+    color: white;
+    margin-bottom: 40px;
+    font-family: "Bungee", sans-serif;
+}
+.gallery button:hover{
+    background-color: #ff7043;
+}
+.gallery h1{
+    font-family: "Asimovian", sans-serif;
+    font-size: 2em;
+
+}
+.gallery p{
+    font-size: 2em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.reviews{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    height: 500px;
+    
+}
+.reviews h1{
+    font-size: 3em;
+    font-family: "Asimovian", sans-serif;
+}
+.response h1{
+    font-size: 2em;
+}
+.reviews p{
+    font-size: 2em;
+}
+.response p{
+    font-size: 1.2em;
+}
+.names p{
+    font-size: 1.2em;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+   
+
+}
+.response{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid green;
+    margin: 10px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+.response p{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.user{
+    display: flex;
+    flex-direction: row;
+    margin-left: 20px;
+    
+
+}
+.user img{
+    width: 100px;
+    height: 100px;
+    margin-right: 30px;
+
+    
+}
+.names{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 5s , ease-in-out ;
+}
+.response:hover{
+    box-shadow: 5px 5px 5px black;
+    transform: translateX( -40px);
+    transform: translateY( -40px);
+}
+.names p{
+    margin-top: -10px;
+}
+#footer{
+    position: sticky;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #6D4C41;
+    color: #f5f5f5;
+
+}
+.maanet{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+}
+.maanet h1{
+    text-align: center;
+    margin-left: 50px;
+    font-family:"Asimovian", sans-serif;
+}
+.maanet pre{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navigation{
+    display: block;
+    width: 350px;
+
+}
+.navigation h1{
+    margin-left: 30px;
+    font-family: "Asimovian", sans-serif;
+}
+.navigation li{
+    padding: 10px 40px;
+    list-style: square;
+    border-bottom: 3px solid blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.navigation a{
+    text-decoration: none;
+    color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.navigation a:hover{
+    color: #4FC3F7;
+    font-size: 1.2em;
+}
+.us{
+    display: block;
+    
+    margin-right: 30px;
+
+}
+.us li{
+    list-style: none;
+    padding: 10px 40px;
+}
+.us h1{
+    margin-left: 30px;
+    font-family: "Asimovian", sans-serif;
+}
+.us a{
+    text-decoration: none;
+    color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.us a:hover{
+    color: #4FC3F7;
+    font-size: 1.2em;
+}
+.copyright{
+    padding-left: 30px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    background-color: black;
+    color: aliceblue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

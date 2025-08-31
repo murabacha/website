@@ -1,0 +1,138 @@
+.bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.message{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    gap: 50px;
+    flex-direction: row;
+
+}
+.form{
+    background-color: #4FC3F7;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    height: 600px;
+
+}
+.a{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-left: 3;
+
+}
+.a h1{
+    text-align: center;
+    color: #2E7D32;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.a label{
+    font-size: 20px;
+    color: #2E7D32;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    float: right;
+}
+.a input, .a textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #B0BEC5;
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.b{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 95px;
+}
+.b label{
+    font-size: 20px;
+    color: #2E7D32;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    float: right;
+}
+.b input, .b textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #B0BEC5;
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+.button button{
+    margin-top: 50px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #2E7D32;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.button button:hover{
+    background-color: #1B5E20;
+    transition: 0.3s;
+}
+.touch{
+    background-color: #4FC3F7;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    height: 600px;
+
+}
+.touch h3{
+    color: #2E7D32;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.touch p{
+    color: #212121;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.5;
+}
+.touch h3 a{
+    text-decoration: none;
+    color: #d94b09;
+}
+.touch h3 a:hover{
+    text-decoration: underline;
+    color: #b43e07;
+    transition: 0.3s;
+    font-size: 1.2em;
+}
+.touch h1{
+    text-align: center;
+    color: #ee0c00;
+    margin-bottom: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
